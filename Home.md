@@ -1,1 +1,1 @@
-Welcome to the cega_gui wiki!
+[Original Specs](https://github.com/ezlab/cega_gui/wiki/Original-Specs)
