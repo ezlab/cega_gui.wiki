@@ -3,7 +3,7 @@ Table view:
 ![](http://ceggdev.ezlab.org/cega_data/mockup_Update.png)
 
 # Updates:
-- Button 'Browse on UCSC', 'link_UCSC' for the whole searched region [Issue 20](https://github.com/ezlab/cega_gui/issues/20)
+- Button 'Browse on UCSC', 'link_UCSC_region' for the whole searched region [Issue 20](https://github.com/ezlab/cega_gui/issues/20)
 - Download button on top download abilities after selection on the table. I will add a /bed and a /fasta page to handle downloads. [Issue 19](https://github.com/ezlab/cega_gui/issues/19)
 - Add image in the row view, The links where precomputed images were taken are available in the json as 'link_image'. This image when clicked on should open a new tab to the 'link_UCSC'
 - Add 'Help' icons linking to the help page 
