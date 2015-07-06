@@ -8,8 +8,11 @@ Table view:
 - Add image in the row view, The links where precomputed images were taken are available in the json as 'link_image'. This image when clicked on should open a new tab to the 'link_UCSC'
 - Add 'Help' icons linking to the help page 
 -  Added 4 more columns to the main table. 
+
 ## Columns:
+
 ###  "Chromatin HMM"
+
 In it there will be 9 dots of different colors depending on the values of 9 different features: 'gm12878', 'h1hesc', 'hepg2', 'hmec', 'hsmm', 'huvec', 'k562', 'nhek', 'nhlf'.
 The possible values of these 9 features are:
 name of value => associated hexadecimal color code
